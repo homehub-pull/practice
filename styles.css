@@ -1,0 +1,171 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: "Open Sans", Arial, Helvetica, sans-serif;
+  color: #333;
+  background: #fff;
+}
+
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 18px 40px;
+  background: #fff;
+  border-bottom: 1px solid #e8e8e8;
+}
+
+.logo {
+  color: #bdbdbd;
+  text-decoration: none;
+  font-size: 28px;
+  font-weight: 400;
+  letter-spacing: 0.5px;
+  text-transform: lowercase;
+}
+
+.menu-btn {
+  width: 44px;
+  height: 40px;
+  border: 1px solid #d0d0d0;
+  background: #fff;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  gap: 5px;
+  cursor: pointer;
+  padding: 0;
+}
+
+.menu-btn span {
+  display: block;
+  width: 22px;
+  height: 2px;
+  background: #222;
+}
+
+.numbers-section {
+  position: relative;
+  overflow: hidden;
+  background: #79acbe;
+  padding: 70px 40px 90px;
+  min-height: calc(100vh - 77px);
+}
+
+.blob {
+  position: absolute;
+  border-radius: 50%;
+  background: rgba(180, 210, 220, 0.45);
+  pointer-events: none;
+  z-index: 0;
+}
+
+.blob-1 {
+  width: 520px;
+  height: 420px;
+  top: -80px;
+  left: -120px;
+  border-radius: 60% 40% 55% 45%;
+}
+
+.blob-2 {
+  width: 480px;
+  height: 380px;
+  right: -100px;
+  bottom: -60px;
+  border-radius: 45% 55% 40% 60%;
+  background: rgba(200, 220, 230, 0.4);
+}
+
+.cards {
+  position: relative;
+  z-index: 1;
+  max-width: 980px;
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 28px 32px;
+}
+
+.card {
+  background: #fff;
+  border: 2px solid #4f8fa8;
+  border-radius: 0 28px 0 28px;
+  padding: 36px 32px 40px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  min-height: 220px;
+}
+
+.num {
+  margin: 0 0 18px;
+  font-size: 56px;
+  font-weight: 700;
+  line-height: 1;
+  color: #79acbe;
+}
+
+.card p {
+  margin: 0;
+  font-style: italic;
+  font-size: 15px;
+  line-height: 1.55;
+  color: #4a4a4a;
+}
+
+
+@media (max-width: 900px) {
+  .header {
+    padding: 14px 20px;
+  }
+
+  .numbers-section {
+    padding: 40px 20px 60px;
+  }
+
+  .cards {
+    gap: 20px;
+  }
+
+  .card {
+    min-height: 0;
+    padding: 28px 22px 32px;
+  }
+
+  .num {
+    font-size: 44px;
+  }
+}
+
+@media (max-width: 600px) {
+  .cards {
+    grid-template-columns: 1fr;
+  }
+
+  .logo {
+    font-size: 24px;
+  }
+
+  .blob-1,
+  .blob-2 {
+    width: 280px;
+    height: 240px;
+  }
+
+  .card {
+    border-radius: 0 20px 0 20px;
+  }
+
+  .num {
+    font-size: 40px;
+  }
+
+  .card p {
+    font-size: 14px;
+  }
+}
